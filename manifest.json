@@ -1,0 +1,17 @@
+{
+  "name": "HerCare — Your Gentle Space",
+  "short_name": "HerCare",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f7ff",
+  "theme_color": "#8b5cf6",
+  "description": "A private menstrual cycle and wellbeing companion.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
